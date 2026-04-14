@@ -1,0 +1,1 @@
+Age: 30, Qualification: 12th, Category: bc
